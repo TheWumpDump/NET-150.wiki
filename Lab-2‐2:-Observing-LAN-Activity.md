@@ -1,3 +1,14 @@
+Overview:
+I used ping commands and Wireshark to track basic LAN traffic.
+
+Commands used (in cmd): 
+1. ping [ip] - Pings the ip listed
+2. ipconfig /all - Shows all info about LAN connections
+
+
+***
+
+
 Ping:
 
 ![image](https://github.com/TheWumpDump/NET-150/assets/143448272/6204bd74-6312-4db6-9056-825380bb3e17)
