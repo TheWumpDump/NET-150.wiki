@@ -7,7 +7,7 @@ For PCs to be “on the same network”, they must be able to communicate withou
 
 Step 10: 
 
-![image](https://github.com/TheWumpDump/NET-150/assets/143448272/4da47d77-808c-4b68-9e9c-963b6b5660d7)
+![image](https://github.com/TheWumpDump/NET-150/assets/143448272/bd2e9df2-430c-45f7-a856-2204a8b164af)
 
 Step 12:
 
